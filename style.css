@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #87CEEB;
+    font-family: sans-serif;
+    touch-action: none;
+    -webkit-user-select: none;
+}
+
+#game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to bottom, #87CEEB, #2e7d32);
+}
+
+#score-display {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 1.5rem;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 30px;
+    z-index: 10;
+}
+
+/* かごを大きく(180px) */
+#basket {
+    position: absolute;
+    bottom: 60px;
+    left: 50%;
+    width: 180px;
+    height: 150px;
+    font-size: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+/* 恐竜を大きく(120px) */
+.egg {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex; justify-content: center; align-items: center; z-index: 100;
+}
+
+.modal {
+    background: white; padding: 40px; border-radius: 20px; text-align: center;
+    color: #333;
+}
+
+.modal input {
+    font-size: 1.5rem; width: 80px; text-align: center; margin: 10px;
+}
+
+button {
+    padding: 15px 30px; font-size: 1.2rem; background: #2e7d32;
+    color: white; border: none; border-radius: 10px; cursor: pointer;
+}

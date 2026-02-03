@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>恐竜タマゴキャッチ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score-display">スコア: 0 | 残り: <span id="timer">0</span>秒</div>
+        <div id="egg-area"></div>
+        <div id="basket">🧺</div>
+    </div>
+
+    <div id="start-overlay" class="overlay">
+        <div class="modal">
+            <h1>タマゴキャッチ！</h1>
+            <p>何秒間あそぶ？</p>
+            <input type="number" id="game-time" value="30" min="10" max="120">
+            <div style="margin-top: 20px;">
+                <button onclick="startGame()">ゲームスタート</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="result-overlay" class="overlay" style="display: none;">
+        <div class="modal">
+            <h1>タイムアップ！</h1>
+            <p style="font-size: 2rem; color: #e91e63;">スコア: <span id="final-score">0</span> 点</p>
+            <div style="margin-top: 20px;">
+                <button onclick="showStartScreen()">もういちど遊ぶ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
